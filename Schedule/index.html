@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Schedule</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    .table-frame {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      padding: 1.25rem; /* p-5 */
+    }
+
+    .fixed-table {
+      width: 900px;      
+      border-collapse: collapse;
+      transform-origin: top left;
+    }
+
+    @media (max-width: 420px) {
+      .fixed-table {
+        transform: scale(0.55);
+      }
+      .table-frame {
+        height: calc(900px * 0.55); 
+      }
+    }
+
+    @media (min-width: 421px) and (max-width: 640px) {
+      .fixed-table {
+        transform: scale(0.72);
+      }
+      .table-frame {
+        height: calc(900px * 0.72);
+      }
+    }
+
+    .fixed-table th,
+    .fixed-table td {
+      border: 1px solid #9CA3AF; 
+      padding: 0.5rem; 
+      text-align: center;
+    }
+
+    .hdr { background: #E5E7EB; }     
+    .time-cell-1 { background: #FED7D7; } 
+    .time-cell-2 { background: #FCA5A5; } 
+    .break { background: #FEF3C7; font-weight: 600; } 
+  </style>
+</head>
+<body class="bg-gray-200">
+  <div class="table-frame">
+
+    <table class="fixed-table bg-gray-100" role="table" aria-label="weekly schedule">
+      <tr class="hdr">
+        <th>Time</th>
+        <th>MON</th>
+        <th>TUE</th>
+        <th>WED</th>
+        <th>THU</th>
+        <th>FRI</th>
+        <th>SAT</th>
+        <th>SUN</th>
+      </tr>
+      <tr>
+        <td class="time-cell-1">8:30</td>
+        <td>C++</td>
+        <td>CA</td>
+        <td>Web-Design</td>
+        <td>C++</td>
+        <td>CA</td>
+        <td>Cyber-Security</td>
+        <td>C++</td>
+      </tr>
+      <tr>
+        <td class="time-cell-2">9:30-10:30</td>
+        <td class="break" colspan="7">BREAK</td>
+      </tr>
+
+      <tr>
+        <td class="time-cell-1">10:30</td>
+        <td>Web-Design</td>
+        <td>C++</td>
+        <td>CA</td>
+        <td>C++</td>
+        <td>CA</td>
+        <td>Cyber-Security</td>
+        <td>C++</td>
+      </tr>
+
+      <tr>
+        <td class="time-cell-2">11:30</td>
+        <td class="break" colspan="7">BREAK</td>
+      </tr>
+
+    </table>
+  </div>
+
+</body>
+</html>
